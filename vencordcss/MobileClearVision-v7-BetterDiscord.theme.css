@@ -10,7 +10,7 @@
 /* IMPORT CSS */
 @import url("https://autumn-embers.github.io/autumns-config-files/vencordcss/main.css");
 @import url("https://autumn-embers.github.io/autumns-config-files/vencordcss/betterdiscord.css");
-@font-face {font-family: pixelSans; src: url(https://autumn-embers.github.io/autumns-config-files/assets/PixeloidSans.ttf);}
+@font-face {font-family: pixelSans; src: url("https://autumn-embers.github.io/autumns-config-files/assets/PixeloidSans.ttf");}
 /* SETTINGS */
 :root {
   /* ACCENT COLORS */
